@@ -175,6 +175,8 @@ ALTER TABLE ONLY public.services ALTER COLUMN service_id SET DEFAULT nextval('pu
 
 INSERT INTO public.appointments VALUES (1, 11, 1, '10:30');
 INSERT INTO public.appointments VALUES (2, 11, 2, '11am');
+INSERT INTO public.appointments VALUES (9, 11, 1, '10:30');
+INSERT INTO public.appointments VALUES (10, 11, 2, '11am');
 
 
 --
@@ -199,7 +201,7 @@ INSERT INTO public.services VALUES (5, 'trim');
 -- Name: appointments_appointment_id_seq; Type: SEQUENCE SET; Schema: public; Owner: freecodecamp
 --
 
-SELECT pg_catalog.setval('public.appointments_appointment_id_seq', 8, true);
+SELECT pg_catalog.setval('public.appointments_appointment_id_seq', 10, true);
 
 
 --
